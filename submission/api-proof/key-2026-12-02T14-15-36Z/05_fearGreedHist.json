@@ -1,0 +1,65 @@
+{
+  "capturedAt": "2026-12-02T14:15:44.636Z",
+  "mode": "key",
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v3/fear-and-greed/historical?limit=10",
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "headers": {
+      "date": "Wed, 02 Dec 2026 14:15:44 GMT",
+      "content-type": "application/json",
+      "x-server-traceid": "c72a858c17be8a2c71c7f5702492cce1",
+      "x-cache": "Miss from cloudfront"
+    },
+    "status": {
+      "timestamp": "2026-12-02T14:15:44.435Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 4,
+      "credit_count": 1
+    },
+    "body": {
+      "data": [
+        {
+          "timestamp": "1796083200",
+          "value": 10,
+          "value_classification": "Extreme fear"
+        },
+        {
+          "timestamp": "1795996800",
+          "value": 10,
+          "value_classification": "Extreme fear"
+        },
+        {
+          "timestamp": "1795910400",
+          "value": 9,
+          "value_classification": "Extreme fear"
+        },
+        {
+          "timestamp": "1795824000",
+          "value": 9,
+          "value_classification": "Extreme fear"
+        },
+        {
+          "timestamp": "1795737600",
+          "value": 9,
+          "value_classification": "Extreme fear"
+        },
+        "… 5 more items truncated for readability"
+      ],
+      "status": {
+        "timestamp": "2026-12-02T14:15:44.435Z",
+        "error_code": "0",
+        "error_message": "",
+        "elapsed": 4,
+        "credit_count": 1
+      }
+    }
+  }
+}

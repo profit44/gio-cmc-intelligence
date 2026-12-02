@@ -5,14 +5,14 @@ All results below come from runs on 2026-12-02 (WIB, UTC+7). Commands are reprod
 ## Summary
 | Suite | Command | Result |
 |---|---|---|
-| Unit + API route tests (vitest, CMC mocked with real recorded responses) | `npm test` | **39 / 39 passed** (4 files), 20:04 WIB |
+| Unit + API route tests (vitest, CMC mocked with real recorded responses) | `npm test` | **39 / 39 passed** (4 files), re-run 21:16 WIB |
 | TypeScript strict typecheck | `npm run typecheck` | **0 errors** |
-| Production build | `npm run build` | passed locally, and on Vercel (deployment `dpl_478hf8sppbdmuDqRxvwdWMMp47XL`, READY) |
+| Production build | `npm run build` | passed locally, and on Vercel (latest production redeploy `dpl_EFzwQYXydUiHhxMMZXA5kkEo5p3A`, READY, 21:17 WIB) |
 | E2E, local production server (Playwright, desktop 1440×900 + Android Pixel 7) | `npx next start -p 3210 & npm run test:e2e` | **18 / 18 passed** (9 tests × 2 projects) |
-| E2E against the **public deployment** | `BASE_URL=https://gio-cmc-intelligence.vercel.app npx playwright test` | **18 / 18 passed** (52.3 s), about 19:57 WIB |
-| Secret scan | `npm run security:scan` | **passed**, 123 files checked, `.env` ignored |
+| E2E against the **public deployment** (keyed, production) | `BASE_URL=https://gio-cmc-intelligence.vercel.app npx playwright test` | **18 / 18 passed** (54.7 s), 21:18 WIB, including the client-bundle secret test |
+| Secret scan | `npm run security:scan` | **passed**, 147 files checked, `.env` ignored. A separate scan of the repo (except gitignored `.env.local`) and of the local and live client JS bundles found no key. |
 | Real CMC calls (Keyless Public API) | `npm run proof -- --keyless` | 9 / 9 endpoints HTTP 200, `credit_count` 1 each (`api-proof/keyless-2026-12-02T12-45-29Z/SUMMARY.md`) |
-| Real CMC calls with an API key | `npm run proof` | **not run**: needs the user's own key (BELUM TERVERIFIKASI) |
+| Real CMC calls with an API key | `npm run proof` | 9 / 11 endpoints HTTP 200, `credit_count` 1 each (Basic/keyless set). `/v1/cryptocurrency/trending/latest` and `/v1/cryptocurrency/trending/gainers-losers` returned HTTP 403, `error_code` 1006 (plan does not include Startup), `credit_count` 0. Key redacted. `api-proof/key-2026-12-02T14-15-36Z/SUMMARY.md` |
 
 ## Unit and route tests (39)
 **parse.test.ts (6)**: v3 listings with array quotes; v1 map quotes (trending / gainers-losers); malformed rows, nulls and strings; global metrics; unix-second F&G timestamps to ISO, sorted; CMC20, CMC100 history and Altcoin Season.
@@ -35,9 +35,9 @@ All results below come from runs on 2026-12-02 (WIB, UTC+7). Commands are reprod
 9. Security: client JS has no env-reading code or key header assignment; `/api/health` has no key field; X-Frame-Options DENY; no X-Powered-By
 
 ## Live behaviour observed on the deployment
-- First request after deploy (12:56 UTC / 19:56 WIB): every keyless call returned 429/1022 from Vercel's shared IP, so the app served the **labelled recorded snapshot** (banner shown). About 1 minute later the same deployment returned `overall: live` with `live-keyless` sources, then `cache`. Keyless availability on shared cloud IPs is intermittent; adding `CMC_API_KEY` in Vercel removes this (see USER_ACTIONS.md).
+- After `CMC_API_KEY` was set as a Vercel Production and Preview sensitive env var and production was redeployed (`dpl_EFzwQYXydUiHhxMMZXA5kkEo5p3A`, 21:17 WIB): `GET /api/health` returns `"mode":"key"` and `"cmcKeyConfigured":true` (the key itself is not in the response). `GET /api/market` returned `overall: live` with `live-key` sources for listings, global, Fear & Greed (latest + historical), Altcoin Season, CMC20, CMC100 and CMC100 historical. Trending is served as `derived` after a real 403/1006 from `/v1/cryptocurrency/trending/latest`. The usage log showed 8 credits across the 8 successful calls (trending: 0 credits). The homepage returned 200. The key was not present in health, market, usage or HTML.
+- Earlier the same day, before the key was added (12:56 UTC / 19:56 WIB): every keyless call returned 429/1022 from Vercel's shared IP, so the app served the **labelled recorded snapshot** (banner shown). About 1 minute later that keyless deployment returned `overall: live` with `live-keyless` sources, then `cache`.
 
 ## Known limitations
-- No test runs with a real API key yet (needs the user's key).
-- Startup-tier trending is tested only with mocks; keyless returns the real 403/1005 (captured).
+- The current key's plan does not include Startup endpoints (real 403/1006 on trending and gainers-losers). The app falls back to a labelled *DERIVED BY GIO* trending list. Startup access should appear after DoraHacks registration with the CMC account email.
 - The Android bottom nav scrolls sideways to reach the last item ("API") on a 412 px screen.

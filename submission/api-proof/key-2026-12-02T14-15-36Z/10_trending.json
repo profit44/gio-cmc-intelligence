@@ -1,0 +1,39 @@
+{
+  "capturedAt": "2026-12-02T14:15:52.711Z",
+  "mode": "key",
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v1/cryptocurrency/trending/latest?limit=10&time_period=24h&convert=USD",
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 403,
+    "headers": {
+      "date": "Wed, 02 Dec 2026 14:15:52 GMT",
+      "content-type": "application/json",
+      "x-server-traceid": "0fb3c1f8dde373a331bb9ccf851ce675",
+      "x-cache": "Error from cloudfront"
+    },
+    "status": {
+      "timestamp": "2026-12-02T14:15:52.510Z",
+      "error_code": 1006,
+      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+      "elapsed": 0,
+      "credit_count": 0,
+      "notice": null
+    },
+    "body": {
+      "status": {
+        "timestamp": "2026-12-02T14:15:52.510Z",
+        "error_code": 1006,
+        "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+        "elapsed": 0,
+        "credit_count": 0,
+        "notice": null
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "capturedAt": "2026-12-02T14:15:47.859Z",
+  "mode": "key",
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v3/index/cmc20-latest",
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "headers": {
+      "date": "Wed, 02 Dec 2026 14:15:47 GMT",
+      "content-type": "application/json",
+      "x-server-traceid": "3a989a1266bfac5f9f438f13f1d33932",
+      "x-cache": "Miss from cloudfront"
+    },
+    "status": {
+      "timestamp": "2026-12-02T14:15:47.658Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 6,
+      "credit_count": 1
+    },
+    "body": {
+      "data": {
+        "value": 121.25,
+        "value_24h_percentage_change": -1.72,
+        "last_update": "2026-12-02T14:15:47.000Z",
+        "next_update": "2026-12-02T14:15:48.000Z",
+        "constituents": [
+          {
+            "id": 1,
+            "priceUsd": 59334.786638698475,
+            "units": 0.00144954373134,
+            "name": "Bitcoin",
+            "symbol": "BTC",
+            "url": "https://coinmarketcap.com/currencies/bitcoin",
+            "weight": 70.95
+          },
+          {
+            "id": 1027,
+            "priceUsd": 1661.4158705189366,
+            "units": 0.00880786380062,
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "url": "https://coinmarketcap.com/currencies/ethereum",
+            "weight": 12.07
+          },
+          {
+            "id": 1839,
+            "priceUsd": 559.8551055871469,
+            "units": 0.00948617049911,
+            "name": "BNB",
+            "symbol": "BNB",
+            "url": "https://coinmarketcap.com/currencies/bnb",
+            "weight": 4.38
+          },
+          {
+            "id": 52,
+            "priceUsd": 0.9349131421382518,
+            "units": 4.57106618377517,
+            "name": "XRP",
+            "symbol": "XRP",
+            "url": "https://coinmarketcap.com/currencies/xrp",
+            "weight": 3.53
+          },
+          {
+            "id": 5426,
+            "priceUsd": 71.83835645913976,
+            "units": 0.04263867758905,
+            "name": "Solana",
+            "symbol": "SOL",
+            "url": "https://coinmarketcap.com/currencies/solana",
+            "weight": 2.53
+          },
+          "… 15 more items truncated for readability"
+        ]
+      },
+      "status": {
+        "timestamp": "2026-12-02T14:15:47.658Z",
+        "error_code": "0",
+        "error_message": "",
+        "elapsed": 6,
+        "credit_count": 1
+      }
+    }
+  }
+}

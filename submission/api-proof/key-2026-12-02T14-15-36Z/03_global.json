@@ -1,0 +1,102 @@
+{
+  "capturedAt": "2026-12-02T14:15:41.414Z",
+  "mode": "key",
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v1/global-metrics/quotes/latest?convert=USD",
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "headers": {
+      "date": "Wed, 02 Dec 2026 14:15:41 GMT",
+      "content-type": "application/json",
+      "x-server-traceid": "eaa5ded65ebd8469cde479d71bb5c10a",
+      "x-cache": "Miss from cloudfront"
+    },
+    "status": {
+      "timestamp": "2026-12-02T14:15:41.211Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 9,
+      "credit_count": 1,
+      "notice": null
+    },
+    "body": {
+      "data": {
+        "quote": {
+          "USD": {
+            "total_market_cap": 2044553905475.1113,
+            "total_volume_24h": 60920421268.49,
+            "total_volume_24h_reported": 506700677725.53,
+            "altcoin_volume_24h": 36190201113.07283,
+            "altcoin_volume_24h_reported": 342459326591.4146,
+            "altcoin_market_cap": 850409147759.8295,
+            "defi_volume_24h": 9743139570.753023,
+            "defi_market_cap": 61220586834.37672,
+            "defi_volume_24h_reported": 185727496120.63504,
+            "defi_24h_percentage_change": -12.0632330312,
+            "stablecoin_volume_24h": 63184807023.859535,
+            "stablecoin_volume_24h_reported": 494508170124.51807,
+            "stablecoin_market_cap": 265829402419.37827,
+            "stablecoin_24h_percentage_change": -20.4669009537,
+            "derivatives_volume_24h": 667739590487.7638,
+            "derivatives_volume_24h_reported": 692281205643.4825,
+            "derivatives_24h_percentage_change": -15.012344999,
+            "total_market_cap_yesterday": 2074746101184.7517,
+            "total_volume_24h_yesterday": 76685836733.36,
+            "total_market_cap_yesterday_percentage_change": -1.45522364,
+            "total_volume_24h_yesterday_percentage_change": -20.55844487,
+            "last_updated": "2026-12-02T14:13:59.999Z"
+          }
+        },
+        "btc_dominance": 58.406127347265,
+        "eth_dominance": 9.940160784317,
+        "active_cryptocurrencies": 7786,
+        "total_cryptocurrencies": 40326,
+        "active_market_pairs": 104978,
+        "active_exchanges": 989,
+        "total_exchanges": 13495,
+        "last_updated": "2026-12-02T14:13:59.999Z",
+        "eth_dominance_yesterday": 9.9912292,
+        "btc_dominance_yesterday": 58.60465489,
+        "eth_dominance_24h_percentage_change": -0.051068415683,
+        "btc_dominance_24h_percentage_change": -0.198527542735,
+        "defi_volume_24h": 9743139570.753023,
+        "defi_volume_24h_reported": 185727496120.63504,
+        "defi_market_cap": 61220586834.37672,
+        "defi_24h_percentage_change": -12.063233031201,
+        "stablecoin_volume_24h": 63184807023.859535,
+        "stablecoin_volume_24h_reported": 494508170124.51807,
+        "stablecoin_market_cap": 265829402419.37827,
+        "stablecoin_24h_percentage_change": -20.466900953683,
+        "derivatives_volume_24h": 667739590487.7638,
+        "derivatives_volume_24h_reported": 692281205643.4825,
+        "derivatives_24h_percentage_change": -15.012344998998,
+        "total_crypto_dex_currencies": 67402107,
+        "today_incremental_crypto_number": 0,
+        "past_24h_incremental_crypto_number": 105544,
+        "past_7d_incremental_crypto_number": 453552,
+        "past_30d_incremental_crypto_number": 2013351,
+        "today_change_percent": 0.000037090842,
+        "tracked_yearly_number": {
+          "maxIncrementalNumber": 7681147,
+          "minIncrementalNumber": 26,
+          "maxIncrementalDate": "2026-03-19T00:00:00.000Z",
+          "minIncrementalDate": "2026-12-02T00:00:00.000Z"
+        }
+      },
+      "status": {
+        "timestamp": "2026-12-02T14:15:41.211Z",
+        "error_code": 0,
+        "error_message": null,
+        "elapsed": 9,
+        "credit_count": 1,
+        "notice": null
+      }
+    }
+  }
+}
