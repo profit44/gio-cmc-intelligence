@@ -8,7 +8,7 @@ Track: **AI Agents and Automation** · Build with CMC: API Hackathon, Round 2 ·
 > and every score has a published formula and a confidence value.
 
 - **Live demo:** https://gio-cmc-intelligence.vercel.app
-- **Demo video:** see the GitHub release `v1.0-demo`
+- **Demo video (2:19, 1080p):** https://github.com/profit44/gio-cmc-intelligence/releases/download/v1.0-demo/GIO_CMC_DEMO.mp4 (release `v1.0-demo`)
 - **Real API evidence:** [`submission/api-proof/`](submission/api-proof/) (raw request/response pairs) and the in-app *API & Method* tab (live call log with HTTP status and `credit_count`)
 
 ## What it does
@@ -99,6 +99,10 @@ npm run proof         # record real CMC request/response evidence (key redacted)
 ```
 
 Results: [`submission/TESTING_REPORT.md`](submission/TESTING_REPORT.md).
+
+## Submission documents
+
+[`submission/`](submission/): competition rules (verified), project description, DoraHacks text, endpoints used, what the CMC API enabled, API constraints, architecture, testing report, demo script and subtitles, X post draft, self-assessment, handoff, user actions, API proof and screenshots.
 
 ## Disclaimer
 

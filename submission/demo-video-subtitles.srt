@@ -1,0 +1,144 @@
+1
+00:00:04,300 --> 00:00:08,144
+Crypto dashboards show numbers, but they rarely explain them,
+
+2
+00:00:08,194 --> 00:00:11,399
+and almost never show where a conclusion came from.
+
+3
+00:00:11,449 --> 00:00:15,101
+GIO CMC Intelligence is an evidence-first AI market agent,
+
+4
+00:00:15,151 --> 00:00:17,080
+built on the CoinMarketCap API.
+
+5
+00:00:18,031 --> 00:00:22,588
+The overview pulls live CoinMarketCap data: the top 200 listings,
+
+6
+00:00:22,638 --> 00:00:26,486
+global metrics, Fear & Greed, the Altcoin Season Index,
+
+7
+00:00:26,536 --> 00:00:28,824
+and the CMC20 and CMC100 indexes.
+
+8
+00:00:28,874 --> 00:00:31,376
+GIO turns them into a market regime.
+
+9
+00:00:31,426 --> 00:00:35,061
+Every panel carries a source badge and a fetch time.
+
+10
+00:00:36,010 --> 00:00:39,637
+The opportunity scanner ranks assets by Attention Score.
+
+11
+00:00:39,687 --> 00:00:44,891
+It explains why an asset draws attention: momentum, strength against the CMC100,
+
+12
+00:00:44,941 --> 00:00:50,079
+volume expansion, turnover and trend consistency, each with a confidence value.
+
+13
+00:00:50,129 --> 00:00:54,150
+Stablecoins and wrapped tokens are filtered out with CMC tags.
+
+14
+00:00:55,100 --> 00:01:00,216
+Risk intelligence flags extreme moves, volume spikes, thin trading and dilution.
+
+15
+00:01:00,266 --> 00:01:02,670
+It also lists what it does not assess.
+
+16
+00:01:02,720 --> 00:01:04,930
+GIO never calls a token a rug pull.
+
+17
+00:01:05,880 --> 00:01:09,887
+The research agent runs a multi-step plan: fetch, resolve, score,
+
+18
+00:01:09,937 --> 00:01:12,010
+classify the regime, then compose.
+
+19
+00:01:12,060 --> 00:01:16,629
+The report separates facts, estimates and opinion, and cites the endpoint,
+
+20
+00:01:16,679 --> 00:01:19,001
+field and timestamp behind every fact.
+
+21
+00:01:19,051 --> 00:01:23,370
+The same tools are exposed as a function-calling API for other agents.
+
+22
+00:01:24,320 --> 00:01:28,731
+Smart alerts watch price, percentage change, volume, attention or risk.
+
+23
+00:01:28,781 --> 00:01:32,501
+Rules are saved in the browser and checked on every refresh,
+
+24
+00:01:32,551 --> 00:01:34,700
+or by bots through a POST endpoint.
+
+25
+00:01:35,650 --> 00:01:38,970
+The comparison engine puts up to four assets side by side,
+
+26
+00:01:39,020 --> 00:01:43,270
+picks a leader for each metric, and writes conclusions backed by the data.
+
+27
+00:01:44,221 --> 00:01:48,588
+The API & Method tab shows every CoinMarketCap call this server made,
+
+28
+00:01:48,638 --> 00:01:51,341
+with HTTP status, credit count and latency.
+
+29
+00:01:51,391 --> 00:01:55,053
+One listings call, costing 1 credit, powers five features.
+
+30
+00:01:55,103 --> 00:01:59,406
+When the free keyless pool is rate limited, GIO falls back to cache,
+
+31
+00:01:59,456 --> 00:02:01,711
+then to a clearly labelled snapshot.
+
+32
+00:02:02,666 --> 00:02:05,836
+And it works on Android, with a bottom navigation bar.
+
+33
+00:02:07,086 --> 00:02:08,405
+GIO CMC Intelligence.
+
+34
+00:02:08,455 --> 00:02:13,100
+Built with the CoinMarketCap API for the AI Agents and Automation track.
+
+35
+00:02:13,150 --> 00:02:16,947
+The live demo and source code are linked in the submission.
+
+36
+00:02:16,997 --> 00:02:18,316
+Not financial advice.
+
