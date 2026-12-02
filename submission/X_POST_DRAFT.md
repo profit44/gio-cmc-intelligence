@@ -12,7 +12,7 @@ An AI market agent that explains the market AND shows its evidence: every fact c
 ✅ Multi-step research agent + tool API
 ✅ Alerts, compare, Android-ready
 
-🎬 Demo: https://github.com/profit44/gio-cmc-intelligence/releases/download/v1.0-demo/GIO_CMC_DEMO.mp4
+🎬 Demo: https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4
 🔗 BUIDL: <DORAHACKS_BUIDL_URL>
 💻 Code: https://github.com/profit44/gio-cmc-intelligence
 
@@ -21,6 +21,6 @@ An AI market agent that explains the market AND shows its evidence: every fact c
 
 Notes: about 470 weighted characters (X counts each link as 23 and each emoji as 2), so it needs an account allowed to post longer than 280 characters. If your account has the 280-character limit, use the short version (about 184 weighted characters):
 
-> GIO CMC Intelligence: an AI market agent on the @CoinMarketCap API that cites the endpoint behind every fact. Demo: https://github.com/profit44/gio-cmc-intelligence/releases/download/v1.0-demo/GIO_CMC_DEMO.mp4 BUIDL: <DORAHACKS_BUIDL_URL> #BuildwithCMC
+> GIO CMC Intelligence: an AI market agent on the @CoinMarketCap API that cites the endpoint behind every fact. Demo: https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4 BUIDL: <DORAHACKS_BUIDL_URL> #BuildwithCMC
 
 **BELUM TERVERIFIKASI**: that @CoinMarketCap is the right handle to tag (it is CMC's commonly known account; check before posting).

@@ -28,4 +28,4 @@ GIO fetches CoinMarketCap data (listings, global metrics, Fear & Greed, Altcoin 
 ## Links
 - Live demo: https://gio-cmc-intelligence.vercel.app
 - Source: https://github.com/profit44/gio-cmc-intelligence
-- Demo video: https://github.com/profit44/gio-cmc-intelligence/releases/download/v1.0-demo/GIO_CMC_DEMO.mp4
+- Demo video: https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4

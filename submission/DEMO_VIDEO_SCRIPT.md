@@ -1,6 +1,6 @@
 # Demo video script (as recorded)
 
-File: `GIO_CMC_DEMO.mp4` (GitHub release `v1.0-demo`). 1920×1080, H.264/AAC, 2:19. English voiceover generated with Piper TTS (en_US voice), subtitles burned in (`demo-video-subtitles.srt`).
+File: [https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4](https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4) (also in `public/GIO_CMC_DEMO.mp4` and GitHub release `v1.0-demo`). 1920×1080, H.264/AAC, 2:19. English voiceover generated with Piper TTS (en_US voice), subtitles burned in (`demo-video-subtitles.srt`).
 Recorded on 2026-12-02 (about 19:58 WIB) with Playwright from the running app (production build, `next start`) using **real CMC Keyless Public API data**. Nothing was edited into the UI. Badges such as `STALE CACHE` visible in the video are real fallbacks that happened during recording.
 
 | Time | Screen | Voiceover |

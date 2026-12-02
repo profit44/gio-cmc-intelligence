@@ -5,7 +5,8 @@ State as of 2026-12-02, about 20:15 WIB.
 ## Where things are
 - Repo (public): https://github.com/profit44/gio-cmc-intelligence (branch `main`)
 - Live: https://gio-cmc-intelligence.vercel.app (Vercel team `profit44`, project `gio-cmc-intelligence`, production; no CMC key configured, so it runs keyless)
-- Video: GitHub release `v1.0-demo`, asset `GIO_CMC_DEMO.mp4`
+- Video (direct mp4, use this in DoraHacks): https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4
+- Same file on GitHub release `v1.0-demo`
 - Local working copy on the build box: `/workspace/gio-cmc-intel`; video pipeline `/workspace/gio-cmc-video` (`record.mjs` → `build.py`)
 - ZIP: `/workspace/GIO_CMC_INTELLIGENCE.zip` (source + submission docs, no node_modules / .next / .env / test output)
 

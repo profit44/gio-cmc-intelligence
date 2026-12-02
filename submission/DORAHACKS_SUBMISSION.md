@@ -11,7 +11,7 @@
 **Links**
 - GitHub (public): https://github.com/profit44/gio-cmc-intelligence
 - Live demo: https://gio-cmc-intelligence.vercel.app
-- Demo video: https://github.com/profit44/gio-cmc-intelligence/releases/download/v1.0-demo/GIO_CMC_DEMO.mp4
+- Demo video: https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4
 - X post: <PASTE YOUR X POST URL HERE>
 
 **Description**

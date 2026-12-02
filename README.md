@@ -8,7 +8,8 @@ Track: **AI Agents and Automation** · Build with CMC: API Hackathon, Round 2 ·
 > and every score has a published formula and a confidence value.
 
 - **Live demo:** https://gio-cmc-intelligence.vercel.app
-- **Demo video (2:19, 1080p):** https://github.com/profit44/gio-cmc-intelligence/releases/download/v1.0-demo/GIO_CMC_DEMO.mp4 (release `v1.0-demo`)
+- **Demo video (2:19, 1080p):** https://gio-cmc-intelligence.vercel.app/GIO_CMC_DEMO.mp4
+- GitHub release (same file): https://github.com/profit44/gio-cmc-intelligence/releases/tag/v1.0-demo
 - **Real API evidence:** [`submission/api-proof/`](submission/api-proof/) (raw request/response pairs) and the in-app *API & Method* tab (live call log with HTTP status and `credit_count`)
 
 ## What it does
