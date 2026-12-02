@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "proof": "tsx scripts/capture-api-proof.ts",
-    "security:scan": "tsx scripts/security-scan.ts"
+    "security:scan": "tsx scripts/security-scan.ts",
+    "prebuild": "node scripts/ensure-demo-video.mjs"
   },
   "engines": {
     "node": ">=20"
