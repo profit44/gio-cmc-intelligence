@@ -1,0 +1,19 @@
+HTTP/2 200 
+content-type: application/json
+content-length: 3610
+date: Wed, 02 Dec 2026 12:22:11 GMT
+access-control-max-age: 600
+server: nginx
+vary: Accept-Encoding
+x-envoy-decorator-operation: cmc-pro-api-service-trial.cmc-backend.svc.cluster.local:9700/*
+x-envoy-upstream-service-time: 10
+x-server-traceid: f08c67101a43bb49e18c36b1d1b2a166
+x-traefik-route: cmc-proapi-public-service
+access-control-allow-origin: *
+access-control-allow-headers: origin, accept, DNT, Keep-Alive, User-Agent, X-Requested-With, If-Modified-Since, Cache-Control, Content-Type, Authorization, accept-language, X-CMC_PRO_API_KEY
+access-control-allow-methods: OPTIONS, HEAD, GET, POST, PUT, DELETE, PATCH
+x-cache: Miss from cloudfront
+via: 1.1 64238c1e409ec4df6b2aae4502dae038.cloudfront.net (CloudFront)
+x-amz-cf-pop: IAD55-P7
+x-amz-cf-id: _lKcGJI0V6P1ITn9YWlDDu0QBgk7CwBWrtUzt_qCPTCI6jEauMN_6Q==
+

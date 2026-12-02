@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+.cache/
+# Secrets: never commit real env files
+.env
+.env.*
+!.env.example
+# local scratch
+video-work/

@@ -1,0 +1,2 @@
+GET https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest
+2026-12-02T12:23:31Z

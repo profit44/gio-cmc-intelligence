@@ -1,0 +1,101 @@
+{
+  "capturedAt": "2026-12-02T12:46:30.025Z",
+  "mode": "keyless",
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest?convert=USD",
+    "headers": {
+      "Accept": "application/json"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "headers": {
+      "date": "Wed, 02 Dec 2026 12:46:29 GMT",
+      "content-type": "application/json",
+      "x-server-traceid": "771d1b476b16f0409647b4f6e91232d9",
+      "x-cache": "Miss from cloudfront"
+    },
+    "status": {
+      "timestamp": "2026-12-02T12:46:29.831Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 3,
+      "credit_count": 1,
+      "notice": null
+    },
+    "body": {
+      "data": {
+        "quote": {
+          "USD": {
+            "total_market_cap": 2060827017945.6265,
+            "total_volume_24h": 63156999745.64,
+            "total_volume_24h_reported": 518473434860.69,
+            "altcoin_volume_24h": 36730527143.23832,
+            "altcoin_volume_24h_reported": 348458358491.4553,
+            "altcoin_market_cap": 854716120285.8687,
+            "defi_volume_24h": 9918441624.80973,
+            "defi_market_cap": 61557838766.05704,
+            "defi_volume_24h_reported": 186719438158.35684,
+            "defi_24h_percentage_change": -10.4705419724,
+            "stablecoin_volume_24h": 65287942042.997025,
+            "stablecoin_volume_24h_reported": 507820406545.88153,
+            "stablecoin_market_cap": 265856675852.75427,
+            "stablecoin_24h_percentage_change": -17.8675325493,
+            "derivatives_volume_24h": 688697739513.5085,
+            "derivatives_volume_24h_reported": 715682644878.3228,
+            "derivatives_24h_percentage_change": -13.0467655834,
+            "total_market_cap_yesterday": 2094920240947.5034,
+            "total_volume_24h_yesterday": 76612761041.72,
+            "total_market_cap_yesterday_percentage_change": -1.62742344,
+            "total_volume_24h_yesterday_percentage_change": -17.56334208,
+            "last_updated": "2026-12-02T12:44:59.999Z"
+          }
+        },
+        "btc_dominance": 58.525576729972,
+        "eth_dominance": 9.978506570023,
+        "active_cryptocurrencies": 7786,
+        "total_cryptocurrencies": 40326,
+        "active_market_pairs": 104975,
+        "active_exchanges": 989,
+        "total_exchanges": 13492,
+        "last_updated": "2026-12-02T12:44:59.999Z",
+        "eth_dominance_yesterday": 9.99743243,
+        "btc_dominance_yesterday": 58.73463477,
+        "eth_dominance_24h_percentage_change": -0.018925859977,
+        "btc_dominance_24h_percentage_change": -0.209058040028,
+        "defi_volume_24h": 9918441624.80973,
+        "defi_volume_24h_reported": 186719438158.35684,
+        "defi_market_cap": 61557838766.05704,
+        "defi_24h_percentage_change": -10.47054197237,
+        "stablecoin_volume_24h": 65287942042.997025,
+        "stablecoin_volume_24h_reported": 507820406545.88153,
+        "stablecoin_market_cap": 265856675852.75427,
+        "stablecoin_24h_percentage_change": -17.867532549349,
+        "derivatives_volume_24h": 688697739513.5085,
+        "derivatives_volume_24h_reported": 715682644878.3228,
+        "derivatives_24h_percentage_change": -13.046765583444,
+        "total_crypto_dex_currencies": 67402107,
+        "today_incremental_crypto_number": 0,
+        "past_24h_incremental_crypto_number": 105544,
+        "past_7d_incremental_crypto_number": 453552,
+        "past_30d_incremental_crypto_number": 2013351,
+        "today_change_percent": 0.000037090842,
+        "tracked_yearly_number": {
+          "maxIncrementalNumber": 7681147,
+          "minIncrementalNumber": 26,
+          "maxIncrementalDate": "2026-03-19T00:00:00.000Z",
+          "minIncrementalDate": "2026-12-02T00:00:00.000Z"
+        }
+      },
+      "status": {
+        "timestamp": "2026-12-02T12:46:29.831Z",
+        "error_code": 0,
+        "error_message": null,
+        "elapsed": 3,
+        "credit_count": 1,
+        "notice": null
+      }
+    }
+  }
+}

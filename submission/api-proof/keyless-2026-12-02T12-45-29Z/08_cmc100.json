@@ -1,0 +1,80 @@
+{
+  "capturedAt": "2026-12-02T12:47:13.930Z",
+  "mode": "keyless",
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest",
+    "headers": {
+      "Accept": "application/json"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "headers": {
+      "date": "Wed, 02 Dec 2026 12:47:13 GMT",
+      "content-type": "application/json",
+      "x-server-traceid": "187d1c9c7e1d55ce1babf73027823eb3",
+      "x-cache": "Miss from cloudfront"
+    },
+    "status": {
+      "timestamp": "2026-12-02T12:47:13.748Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 6,
+      "credit_count": 1
+    },
+    "body": {
+      "data": {
+        "value": 117.17,
+        "value_24h_percentage_change": -1.86,
+        "last_update": "2026-12-02T12:45:00.000Z",
+        "next_update": "2026-12-02T12:50:00.000Z",
+        "constituents": [
+          {
+            "id": 1,
+            "name": "Bitcoin",
+            "symbol": "BTC",
+            "url": "https://coinmarketcap.com/currencies/bitcoin",
+            "weight": 67.89
+          },
+          {
+            "id": 1027,
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "url": "https://coinmarketcap.com/currencies/ethereum",
+            "weight": 11.57
+          },
+          {
+            "id": 1839,
+            "name": "BNB",
+            "symbol": "BNB",
+            "url": "https://coinmarketcap.com/currencies/bnb",
+            "weight": 4.17
+          },
+          {
+            "id": 52,
+            "name": "XRP",
+            "symbol": "XRP",
+            "url": "https://coinmarketcap.com/currencies/xrp",
+            "weight": 3.36
+          },
+          {
+            "id": 5426,
+            "name": "Solana",
+            "symbol": "SOL",
+            "url": "https://coinmarketcap.com/currencies/solana",
+            "weight": 2.41
+          },
+          "… 95 more items truncated for readability"
+        ]
+      },
+      "status": {
+        "timestamp": "2026-12-02T12:47:13.748Z",
+        "error_code": "0",
+        "error_message": "",
+        "elapsed": 6,
+        "credit_count": 1
+      }
+    }
+  }
+}

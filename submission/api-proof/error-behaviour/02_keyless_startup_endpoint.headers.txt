@@ -1,0 +1,16 @@
+HTTP/2 403 
+content-type: application/json
+content-length: 168
+date: Wed, 02 Dec 2026 12:47:43 GMT
+access-control-allow-origin: *
+server: nginx
+vary: Accept-Encoding
+x-envoy-decorator-operation: cmc-pro-api-service-trial.cmc-backend.svc.cluster.local:9700/*
+x-envoy-upstream-service-time: 1
+x-server-traceid: 6970588d6bc113b2a2e14c9448dd648f
+x-traefik-route: cmc-proapi-public-service
+x-cache: Error from cloudfront
+via: 1.1 f5be520a0e05096cc6c019d4cccce3a2.cloudfront.net (CloudFront)
+x-amz-cf-pop: IAD55-P7
+x-amz-cf-id: LZZALJ2wevZmsG_Bg2xWq3TPWb2XObL-HQpj81iS-7Gdm7GXQdi-Vw==
+

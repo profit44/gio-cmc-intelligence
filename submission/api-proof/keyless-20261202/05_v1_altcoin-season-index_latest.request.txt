@@ -1,0 +1,2 @@
+GET https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest
+2026-12-02T12:22:05Z

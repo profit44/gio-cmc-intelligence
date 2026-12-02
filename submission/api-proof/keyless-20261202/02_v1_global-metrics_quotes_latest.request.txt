@@ -1,0 +1,2 @@
+GET https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest?convert=USD
+2026-12-02T12:23:14Z

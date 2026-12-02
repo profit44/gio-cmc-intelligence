@@ -1,0 +1,5 @@
+{
+ "recordedAt": "2026-12-02T12:21:41.411Z",
+ "via": "CoinMarketCap Keyless Public API (https://pro-api.coinmarketcap.com/public-api)",
+ "note": "Real CMC responses recorded by scripts on 2026-12-02. Used only as a clearly labelled fallback when live calls fail."
+}

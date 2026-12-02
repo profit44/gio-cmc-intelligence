@@ -1,0 +1,2 @@
+GET https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical?count=10&interval=daily
+2026-12-02T12:24:21Z
